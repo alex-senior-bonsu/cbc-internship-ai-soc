@@ -1,10 +1,10 @@
 # Day 1: The alert queue
 
-What I built: ...
+What I built: A python script to count SOC alerts by rule and severity for BOOK Nook, Pune
 
-What it printed: ...
+What it printed: !7 alerts in the queue: 6 high, 5 medium, 6 low. Top rule was impossible_travel with 4 alerts
 
-What I learned: ...
+What I learned: I learned: SOC watches alerts and decides what is real. Every alerts has a rule, severity, host and secure IP
 
 ![output](output_day1.png)
 
