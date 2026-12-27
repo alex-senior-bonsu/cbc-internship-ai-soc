@@ -1,10 +1,10 @@
 # Day 2: Triage: what first?
 
-What I built: ...
+What I built: A python triage script that scores security alerts and shows the top 5 to look at first.
 
-What it printed: ...
+What it printed: The top 5 were SQL injection attempts with 17 on host web-01. The summary said 6 to 17 alerts are low-score noise.
 
-What I learned: ...
+What I learned: Sorting alerts by score helps me focus on the most serious alerts first instead of checking everything in order
 
 ![output](output_day2.png)
 
