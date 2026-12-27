@@ -1,10 +1,10 @@
 # Day 3: Brute force
 
-What I built: ...
+What I built: A detector that counts failed sign-ins per IP address in 10 minutes and flags any address with 5 or more fails.
 
-What it printed: ...
+What it printed: Normal fails (people mistyping) stay under the line: 3. Summary: 0 address(es) with brute force: none
 
-What I learned: ...
+What I learned: I changed the line from 5 to 3. No new alerts appeared, so the fails were normal mistyping, not real attack. A lower line can cause false positives.
 
 ![output](output_day3.png)
 
