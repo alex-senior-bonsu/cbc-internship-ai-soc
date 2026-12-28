@@ -1,10 +1,10 @@
 # Day 6: Threat intel
 
-What I built: ...
+What I built: A python checker that compares today's IP address against a blocklist of known bad addressess.
 
-What it printed: ...
+What it printed: Summary: 1 blocklist match(es): 203.0.113.189 in fw, web
 
-What I learned: ...
+What I learned: Threat intel helps catch known attackers, but no match does not mean safe because a new attacker is on no list yet.
 
 ![output](output_day6.png)
 
