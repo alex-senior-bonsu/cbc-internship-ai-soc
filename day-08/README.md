@@ -1,10 +1,10 @@
 # Day 8: MITRE ATT&CK
 
-What I built: A python script, 'attack_map.py, that reads my auth, web, and firewall logs and maps the attacker activity it finds to MITRE ATTACK techniques.
+What I built: A python script, 'attack_map.py, that reads my auth, web, and firewall logs and maps the attacker activity it finds to MITRE ATT&CK techniques.
 
 What it printed: 3 findings mapped to T1048 and T1190 .It found T1190 Exploit Public-Facing Application twice, once because of the SQL injection in the web log and once because /admin answered 200 to the attacker. It also found T1048 Exfiltration over Alternative Protocol because of 5 large uploads to one outside address.
 
-What I learned: MITRE ATT&CK gives shared names and codes for attacker behaviour, like T1190 for exploiting a public-facing application and Ti048 for exfiltrating data. Using the same helps security analysts describe an attack clearly and in the same way. I also learned that one technique can appear more than once for different evidence.
+What I learned: MITRE ATT&CK gives shared names and codes for attacker behaviour, like T1190 for exploiting a public-facing application and T1048 for exfiltrating data. Using the same helps security analysts describe an attack clearly and in the same way. I also learned that one technique can appear more than once for different evidence.
 
 ![output](output_day8.png)
 
