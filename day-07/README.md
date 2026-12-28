@@ -1,4 +1,5 @@
-#Alex Senior Bonsu # Day 7: One timeline
+# Alex Senior Bonsu
+# Day 7: One timeline
 
 What I built: A script that puts log event from different sources into one timeline sorted  by time
 
