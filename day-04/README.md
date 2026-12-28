@@ -1,11 +1,11 @@
 # Day 4: Success after failure
 
-What I built: ...
+What I built: A detector that looks for SUCCESS after 5 or more FAILs from the same address and user. That can mean the account was taken
 
-What it printed: ...
+What it printed: Next steps (wait for a human yes): reset the password, end the sessions, block the address. Summary: 0 suspicious success(es).
 
-What I learned: ...
-
+What I learned: 0 suspicious successes, so no account was taken. If it found one, my 3 next steps would be: 1)
+reset the password, 2) end the sessions, 3) block the address. I must wait for a human yes first.
 ![output](output_day4.png)
 
 > How: open Day 4 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day4.png (that exact name) so the picture line shows it.
