@@ -1,10 +1,10 @@
 # Day 7: One timeline
 
-What I built: ...
+What I built: A script that puts log event from different sources into one timeline sorted  by time
 
-What it printed: ...
+What it printed: 23 events from 12:58:00 to 13:09:40. The same IP, 203.0.113.189, kept repeating SQL injection, XSS path traversal to /etc/passwd, and tries to open/admin.
 
-What I learned: ...
+What I learned: When putting events in time order makes the attack story clear. One attacker was trying many attacks again and again, not just one random request.
 
 ![output](output_day7.png)
 
