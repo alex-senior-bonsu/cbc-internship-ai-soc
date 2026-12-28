@@ -1,10 +1,10 @@
 # Day 5: Web attacks
 
-What I built: ...
+What I built: A python detector that reads web logs and flags SQL injection, XSS and path traversal attacks. 
 
-What it printed: ...
+What it printed: Summary: 15 attack requests (3 types), most from 203.0.113.189
 
-What I learned: ...
+What I learned: Attackers leave patterns in logs, like UNION SELECT, <script>, and regex can catch them.
 
 ![output](output_day5.png)
 
