@@ -4,8 +4,8 @@ What I built: A detector that looks for SUCCESS after 5 or more FAILs from the s
 
 What it printed: Next steps (wait for a human yes): reset the password, end the sessions, block the address. Summary: 0 suspicious success(es).
 
-What I learned: 0 suspicious successes, so no account was taken. If it found one, my 3 next steps would be: 1)
-reset the password, 2) end the sessions, 3) block the address. I must wait for a human yes first.
+What I learned: No account was taken. If one was taken, I would reset the password, end the sessions , and block the address, after a human yes.
+
 ![output](output_day4.png)
 
 > How: open Day 4 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day4.png (that exact name) so the picture line shows it.
