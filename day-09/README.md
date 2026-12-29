@@ -1,10 +1,10 @@
 # Day 9: Data leaving the company
 
-What I built: ...
+What I built: A python script, exfil.py, that adds up the bytes each host sent to each outside address in the firewall log and flags flows that are much bigger than typical.
 
-What it printed: ...
+What it printed: Typical host-to-address total: 23,590 bytes. It flagged 1 flow: EXFIL? web-01 sent 2.4 MB to 203.0.113.189. Summary: 1 flagged flows(s): biggest web-01 -> 203.0.113.189 2.4 MB. When I changed the line to 500,000 bytes, nothing changed, it flagged only that 1 flow. 
 
-What I learned: ...
+What I learned: To find data leaving a company, add up bytes per host per outside address and compare with what is typical. A normal total was about 23,590 bytes, so 2.4 MB to one outside address stands out as possible exfiltration. Lowering the threshold does not always add flags if no other flow is near the line.
 
 ![output](output_day9.png)
 
